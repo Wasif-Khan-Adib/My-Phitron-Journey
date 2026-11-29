@@ -1,1 +1,4 @@
-65 89
+Minimum marks gain by
+rakib 18 65
+Maximum marks gain by
+rifat 23 95
