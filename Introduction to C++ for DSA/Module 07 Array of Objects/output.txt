@@ -1,4 +1,6 @@
-Minimum marks gain by
-rakib 18 65
-Maximum marks gain by
+sakib 15 95
 rifat 23 95
+sifat 24 95
+ifat 17 86
+akib 28 75
+rakib 18 65
