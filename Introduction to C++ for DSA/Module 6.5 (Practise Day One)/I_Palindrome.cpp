@@ -4,9 +4,22 @@ int main()
 {
     string s;
     cin >> s;
-    for(int i = 0; i<s.size(); i++)
+    int flag = 1;
+    for(int i = 0,j = s.size()-1; i<j ;i++,j--)
     {
-        
+        if(s[i] != s[j])
+        {
+            flag = 0;
+            break;
+        }
+    }
+    if(flag == 1)
+    {
+        cout << "YES" << endl;
+    }
+    else
+    {
+        cout << "NO" << endl;
     }
     return 0;
 }
